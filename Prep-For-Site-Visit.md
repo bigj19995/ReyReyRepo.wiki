@@ -3,7 +3,7 @@
 **File must be a PDF or image file (EX:png/jpg)**
 2. Wail on site measure a wall to calibrate the Floorplan
 3. Go to [Link-Live](https://www.link-live.com) -> AirMapper -> Create New Floor Plan\
-![Link Live AirMapper Menu](https://imgur.com/5U5edue)
+![Link Live AirMapper Menu](https://i.imgur.com/5U5edue.png)
 4. Add the floor plan file to the drag and drop or use "Browse for file"
 5. Name and Label the Floor Plan with the sites CIF number
 6. Select Next
