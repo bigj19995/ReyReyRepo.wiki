@@ -34,5 +34,5 @@
 7. Walk problematic aria or locations where wireless issues have been reported 
 8. When walk is completed go to the bottom of the chart page and select the 3 dots
 9. Select "Upload graphs to Link-Live" 
-
-(Cur dbm < -70) 
+## Run an Active Site Survey 
+1. Go to [Active Scan](https://github.com/bigj19995/ReyReyRepo/wiki/WI%E2%80%90FI-Scanner#active-scan) and follow the steps to run an active site survey
