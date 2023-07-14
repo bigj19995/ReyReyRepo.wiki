@@ -19,9 +19,17 @@
 
 ## Scanning Tool
 1. Power on scanner
-2. Open Link-Live App
-3. Set the job name for the site
-* Job Comment should be Customer Number - Customer Name
-4. Find the device name
-5. Upload Site Map to device from link live
-* In Link-Live find the floor plan(s) needed
+2. Connect the scanner to WI-FI
+3. Open Link-Live App
+4. Open the Link-Live menu
+5. Select the Job
+6. Set the job name to {Customer Number} - {Customer Name}
+7. Select Save
+8. Back out to the Link-Live home screen
+9. Find the Name for the scanner in Bold at the top
+1. Go to [Link-Live](https://www.link-live.com) -> AirMapper -> Floorplan
+2. Select the need floor plan(s) needed on site
+3. Check the scanners being used
+4. Select "Push to Units"
+
+[BACK TO WI-FI SCANNER](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner)
