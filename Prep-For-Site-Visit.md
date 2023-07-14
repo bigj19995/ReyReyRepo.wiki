@@ -2,7 +2,7 @@
 1. Contact the dealership or local city to get a site map/floor plan of the location\
 **File must be a PDF or image file (EX:png/jpg)**
 2. Wail on site measure a wall to calibrate the Floorplan
-3. Go to [Link-Live](https://www.link-live.com) -> AirMapper -> Create New Floor Plan![test](https://drive.google.com/file/d/12ivr26awKcbkbAX5xpaILLbqI40Etykf/view?usp=drive_link)
+3. Go to [Link-Live](https://www.link-live.com) -> AirMapper -> Create New Floor Plan\
 4. Add the floor plan file to the drag and drop or use "Browse for file"
 5. Name and Label the Floor Plan with the sites CIF number
 6. Select Next
