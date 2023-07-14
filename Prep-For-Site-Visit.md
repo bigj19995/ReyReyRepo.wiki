@@ -13,7 +13,7 @@
 9. Calibrate the file be selecting "Calibrate"
 1. Find the wall measured in step 2 on the Floorplan and place a dot on each end
 2. Fill the Distance box with the number collected in step 2
-![https://i.imgur.com/G28DiE6.png](Calibration)
+![Calibration](https://i.imgur.com/G28DiE6.png)
 3. Select Set Calibration 
 4. Select Publish and confirm the file was added to Floorplans
 
