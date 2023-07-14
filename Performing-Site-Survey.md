@@ -30,6 +30,8 @@
 3. Login to [Link-Live](https://www.link-live.com) -> AirMapper - AirMapper 
 4. Confirm that the file was uploaded
 
+[BACK TO WI-FI SCANNER](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner)
+
 ## Passive
 ### Setting Up AirMapper
 0. Make sure [Site Prep](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner#prep-for-site-visit) work is done
@@ -60,3 +62,5 @@
 2. Select Upload to Link-Live 
 3. Login to [Link-Live](https://www.link-live.com) -> AirMapper - AirMapper 
 4. Confirm that the file was uploaded
+
+[BACK TO WI-FI SCANNER](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner)
