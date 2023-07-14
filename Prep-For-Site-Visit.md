@@ -18,7 +18,7 @@
 ***
 
 ## Scanning Tool
-1. Power on scanner
+1. Power on scanner with the first button on the right of the device
 2. Connect the scanner to WI-FI
 3. Open Link-Live App
 4. Open the Link-Live menu
