@@ -1,6 +1,19 @@
 ## Site Map
-1. Obtain site floor plan
-2. Add & Calibrate Map in Link-Live
+1. Contact the dealership or local city to get a site map/floor plan of the location
+* File must be an image or a PDF
+2. Wail on site measure a wall to calibrate the Floorplan
+3. Go to [Link-Live](https://www.link-live.com) -> AirMapper -> Create New Floor Plan
+4. Add the floor plan file to the drag and drop or use "Browse for file"
+5. Name and Label the Floor Plan with the sites CIF number
+6. Select Next
+7. Crop the image as needed with the sliding box
+8. Select Next
+9. Calibrate the file be selecting "Calibrate"
+1. Find the wall measured in step 2 on the Floorplan and place a dot on each end
+2. Fill the Distance box with the number collected in step 2
+3. Select Set Calibration 
+4. Select Publish and confirm the file was added to Floorplans
+
 
 ***
 
