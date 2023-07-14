@@ -1,6 +1,6 @@
 ## [Prep For Site Visit](https://github.com/bigj19995/ReyReyRepo/wiki/Prep-For-Site-Visit)
-1. Obtain Floor Plan
-2. Prep Tool
+1. [Collect Site Floorplan/Map](https://github.com/bigj19995/ReyReyRepo/wiki/Prep-For-Site-Visit#site-map)
+2. [Set Up Scanning Tool](https://github.com/bigj19995/ReyReyRepo/wiki/Prep-For-Site-Visit#scanning-tool)
 ## Performing Site Survey
 1. Set Up AirMapper
 2. Run Survey
