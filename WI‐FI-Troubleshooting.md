@@ -36,3 +36,5 @@
 9. Select "Upload graphs to Link-Live" 
 ## Run an Active Site Survey 
 1. Go to [Active Scan](https://github.com/bigj19995/ReyReyRepo/wiki/WI%E2%80%90FI-Scanner#active-scan) and follow the steps to run an active site survey
+
+[BACK TO WI-FI SCANNER](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner)
