@@ -13,3 +13,5 @@
 ## [WI‐FI Troubleshooting](https://github.com/bigj19995/ReyReyRepo/wiki/WI%E2%80%90FI-Troubleshooting/_edit)
 1. [Set Up AutoTest App](https://github.com/bigj19995/ReyReyRepo/wiki/WI%E2%80%90FI-Troubleshooting/_edit#set-up-auto-test)
 2. [Running  AutoTest](https://github.com/bigj19995/ReyReyRepo/wiki/WI%E2%80%90FI-Troubleshooting/_edit#run-test)
+
+[BACK TO NET-ALLY](https://github.com/bigj19995/ReyReyRepo/wiki/Net%E2%80%90Ally)
