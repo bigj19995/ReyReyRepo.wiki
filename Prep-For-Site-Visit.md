@@ -5,7 +5,7 @@
 3. Go to [Link-Live](https://www.link-live.com) -> AirMapper -> Create New Floor Plan\
 ![Link Live AirMapper Menu](https://i.imgur.com/5U5edue.png)
 4. Add the floor plan file to the drag and drop or use "Browse for file"
-![Link Live Floorplan Add](temp)
+![Link Live Floorplan Add](https://i.imgur.com/BtbPkMs.png)
 5. Name and Label the Floor Plan with the sites CIF number
 6. Select Next
 7. Crop the image as needed with the sliding box
@@ -13,6 +13,7 @@
 9. Calibrate the file be selecting "Calibrate"
 1. Find the wall measured in step 2 on the Floorplan and place a dot on each end
 2. Fill the Distance box with the number collected in step 2
+![https://i.imgur.com/G28DiE6.png](Calibration)
 3. Select Set Calibration 
 4. Select Publish and confirm the file was added to Floorplans
 
