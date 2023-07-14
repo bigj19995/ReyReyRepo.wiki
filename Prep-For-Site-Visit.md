@@ -1,6 +1,6 @@
 ## Site Map
 1. Contact the dealership or local city to get a site map/floor plan of the location\
-**File must be an image (png,jpg,ect) or a PDF**
+**File must be an image file (EX:png/jpg) or a PDF**
 2. Wail on site measure a wall to calibrate the Floorplan
 3. Go to [Link-Live](https://www.link-live.com) -> AirMapper -> Create New Floor Plan
 4. Add the floor plan file to the drag and drop or use "Browse for file"
