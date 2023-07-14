@@ -7,8 +7,8 @@
 4. Select the Floor Plan for the site you are at from the options
 5. Back out of floor plan to AirMapper Settings
 6. Select Survey Mode 
-7. Set the mode to Connected (Active)
-* This requires an active connection to the local WI-FI
+7. Set the mode to Connected (Active)\
+**This requires an active connection to the local WI-FI**
 8. Select OK
 9. Select Name 
 1. Name the scan with the location you are scanning 
