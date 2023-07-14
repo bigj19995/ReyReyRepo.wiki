@@ -5,6 +5,7 @@
 3. Go to [Link-Live](https://www.link-live.com) -> AirMapper -> Create New Floor Plan\
 ![Link Live AirMapper Menu](https://i.imgur.com/5U5edue.png)
 4. Add the floor plan file to the drag and drop or use "Browse for file"
+![Link Live Floorplan Add](temp)
 5. Name and Label the Floor Plan with the sites CIF number
 6. Select Next
 7. Crop the image as needed with the sliding box
