@@ -55,8 +55,8 @@
 6. Repeat steps 4 and 5 till the map is completely green 
 * Dots can be removed by selecting the arrow at the top right
 * The map can be rotated with the button on the bottom right
-7. Select the STOP
-* If this is done in ERROR you can select RESUME
+7. Select the STOP\
+**If this is done in ERROR you can select RESUME**
 ### Uploading the Scan
 1. Select the upload button in the top right 
 2. Select Upload to Link-Live 
