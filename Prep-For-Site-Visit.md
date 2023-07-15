@@ -26,6 +26,7 @@
 3. Open Link-Live App\
 ![Link Live App](https://i.imgur.com/fw8eHW7.png)
 4. Open the Link-Live menu
+![Menu](https://i.imgur.com/Csnv5dT.png)
 5. Select the Job
 6. Set the job name to {Customer Number} - {Customer Name}
 7. Select Save
