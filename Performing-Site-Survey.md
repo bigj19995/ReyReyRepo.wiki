@@ -4,6 +4,7 @@
 1. From the home screen of the tool select the AirMapper App\
 ![AirMapper App](https://i.imgur.com/O8EmJLT.png)
 2. Open AirMaper Settings
+![Menu](https://i.imgur.com/Csnv5dT.png)
 3. Select Floor Plan
 4. Select the Floor Plan for the site you are at from the options
 5. Back out of floor plan to AirMapper Settings
@@ -39,6 +40,7 @@
 1. From the home screen of the tool select the AirMapper App\
 ![AirMapper App](https://i.imgur.com/O8EmJLT.png)
 2. Open AirMaper Settings
+![Menu](https://i.imgur.com/Csnv5dT.png)
 3. Select Floor Plan
 4. Select the Floor Plan for the site you are at from the options
 5. Back out of floor plan to AirMapper Settings
