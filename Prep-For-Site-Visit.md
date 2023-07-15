@@ -29,6 +29,7 @@
 ![Menu](https://i.imgur.com/Csnv5dT.png)
 5. Select the Job
 6. Set the job name to {Customer Number} - {Customer Name}
+![Site Name](https://i.imgur.com/fFXoUCp.png)
 7. Select Save
 8. Back out to the Link-Live home screen
 9. Find the Name for the scanner in Bold at the top\
