@@ -17,7 +17,7 @@
 2. Dwell Time should be set to 250ms
 ### Running the Scan
 1. Go to the AirMapper home screen 
-2. Select START at the top right
+2. Select START at the top right\
 ![image](https://i.imgur.com/J57oupI.png)
 3. Tap on your location within the site map
 4. A red circle will appear wait for it to turn green\
@@ -54,10 +54,10 @@
 2. Dwell Time should be set to 250ms
 ### Running the Scan
 1. Go to the AirMapper home screen 
-2. Select START at the top right
+2. Select START at the top right\
 ![image](https://i.imgur.com/J57oupI.png)
 3. Tap on your location within the site map
-4. A red circle will appear wait for it to turn green
+4. A red circle will appear wait for it to turn green\
 ![image](https://i.imgur.com/dLaTEzp.png)
 5. Move to the edge of the circle and tap again 
 6. Repeat steps 4 and 5 till the map is completely green \
