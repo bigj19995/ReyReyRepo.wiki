@@ -6,7 +6,7 @@
 2. Open AirMaper Settings\
 ![Menu](https://i.imgur.com/Csnv5dT.png)
 3. Select Floor Plan
-4. Select the Floor Plan for the site you are at from the options
+4. Select the Floor Plan for the site you are at from the options listed
 5. Back out of floor plan to AirMapper Settings
 6. Select Survey Mode 
 7. Set the mode to Connected (Active)\
@@ -42,10 +42,10 @@
 2. Open AirMaper Settings\
 ![Menu](https://i.imgur.com/Csnv5dT.png)
 3. Select Floor Plan
-4. Select the Floor Plan for the site you are at from the options
-5. Back out of floor plan to AirMapper Settings
+4. Select the Floor Plan for the site you are at from the options listed
+5. Back out of floor plan to AirMapper Settings 
 6. Select Survey Mode 
-7. Set the mode to Current Scan (Passive)sd
+7. Set the mode to Current Scan (Passive)
 8. Select OK
 9. Select Name 
 1. Name the scan with the location you are scanning 
