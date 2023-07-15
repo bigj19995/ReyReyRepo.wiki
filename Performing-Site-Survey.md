@@ -1,7 +1,7 @@
 ## Active 
 ### Setting Up AirMapper
 0. Make sure [Site Prep](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner#prep-for-site-visit) work is done
-1. From the home screen of the tool select the AirMapper App
+1. From the home screen of the tool select the AirMapper App\
 ![AirMapper App](https://i.imgur.com/O8EmJLT.png)
 2. Open AirMaper Settings
 3. Select Floor Plan
@@ -36,7 +36,7 @@
 ## Passive
 ### Setting Up AirMapper
 0. Make sure [Site Prep](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner#prep-for-site-visit) work is done
-1. From the home screen of the tool select the AirMapper App
+1. From the home screen of the tool select the AirMapper App\
 ![AirMapper App](https://i.imgur.com/O8EmJLT.png)
 2. Open AirMaper Settings
 3. Select Floor Plan
