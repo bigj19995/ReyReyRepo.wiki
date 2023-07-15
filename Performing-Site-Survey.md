@@ -30,7 +30,8 @@
 **If this is done in ERROR you can select RESUME**\
 ![image](https://i.imgur.com/RSCk976.png)
 ### Uploading the Scan
-1. Select the upload button in the top right 
+1. Select the upload button in the top right\
+![image](https://i.imgur.com/KMCPq0r.png)
 2. Select Upload to Link-Live 
 3. Login to [Link-Live](https://www.link-live.com) -> AirMapper - AirMapper 
 4. Confirm that the file was uploaded
@@ -68,7 +69,8 @@
 **If this is done in ERROR you can select RESUME**\
 ![image](https://i.imgur.com/RSCk976.png)
 ### Uploading the Scan
-1. Select the upload button in the top right 
+1. Select the upload button in the top right\
+![image](https://i.imgur.com/KMCPq0r.png)
 2. Select Upload to Link-Live 
 3. Login to [Link-Live](https://www.link-live.com) -> AirMapper - AirMapper 
 4. Confirm that the file was uploaded
