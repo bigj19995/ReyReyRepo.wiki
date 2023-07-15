@@ -2,6 +2,7 @@
 ### Setting Up AirMapper
 0. Make sure [Site Prep](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner#prep-for-site-visit) work is done
 1. From the home screen of the tool select the AirMapper App
+![AirMapper App](https://i.imgur.com/O8EmJLT.png)
 2. Open AirMaper Settings
 3. Select Floor Plan
 4. Select the Floor Plan for the site you are at from the options
@@ -36,12 +37,13 @@
 ### Setting Up AirMapper
 0. Make sure [Site Prep](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner#prep-for-site-visit) work is done
 1. From the home screen of the tool select the AirMapper App
+![AirMapper App](https://i.imgur.com/O8EmJLT.png)
 2. Open AirMaper Settings
 3. Select Floor Plan
 4. Select the Floor Plan for the site you are at from the options
 5. Back out of floor plan to AirMapper Settings
 6. Select Survey Mode 
-7. Set the mode to Current Scan (Passive)
+7. Set the mode to Current Scan (Passive)sd
 8. Select OK
 9. Select Name 
 1. Name the scan with the location you are scanning 
