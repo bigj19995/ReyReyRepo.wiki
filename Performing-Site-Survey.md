@@ -22,7 +22,7 @@
 3. Tap on your location within the site map
 4. A red circle will appear, wait for it to turn green\
 ![image](https://i.imgur.com/dLaTEzp.png)
-5. Move to the edge of the circle and tap again 
+5. Move to the edge of the circle and tap again at your new location
 6. Repeat steps 4 and 5 till the map is completely green \
 **Dots can be removed by selecting the arrow at the top right**\
 **The map can be rotated with the button on the bottom right**
