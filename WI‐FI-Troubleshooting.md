@@ -15,12 +15,12 @@ XXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXX
 9. Select Password 
 0. Enter the SSID password
-1. Back out of Wi-Fi Connection\
+1. Back out of Wi-Fi Profile screen\
 XXXXXXXXXXXXXXXXXXXXXXXX
 2. Select IP Configuration
 3. Turn DHCP on/off as needed for the SSID in question\
  **Local IT or Reynolds Networking should know this depending on who runs the Wi-Fi**
-4. If Static is needed request an IP and gateway to use from IT (If DHCP skip to step 20)
+4. If Static is needed request an IP and gateway to use from site IT (If DHCP skip to step 20)
 5. Select Static IP Address 
 6. Set the IP address and hit OK
 7. Select the subnet mask needed
