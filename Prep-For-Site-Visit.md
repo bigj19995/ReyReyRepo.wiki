@@ -6,7 +6,7 @@
 ![Link Live AirMapper Menu](https://i.imgur.com/5U5edue.png)
 4. Add the floor plan file to the drag and drop or use "Browse for file"
 ![Link Live Floorplan Add](https://i.imgur.com/BtbPkMs.png)
-5. Name and Label the Floor Plan with the sites CIF number
+5. Name and Label the Floor Plan with the site's CIF number
 6. Select Next
 7. Crop the image as needed with the sliding box
 8. Select Next
