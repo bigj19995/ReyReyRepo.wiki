@@ -10,7 +10,7 @@
 6. Set the SSID to the SSID you are on site to Test\
 ![image](https://i.imgur.com/hKDdCZ9.png)
 7. If SSID is not password protected skip select Authentication and set to "Open" (skip to step 12)
-8. If SSID is password protected select Authentication then set to the SSID Authentication type\
+8. If SSID is password protected select Authentication then set to the SSID Authentication type.\
 **Local IT or Reynolds Networking should know this depending on who runs the Wi-Fi**\
 ![image](https://i.imgur.com/McZqXv5.png)
 9. Select Password 
