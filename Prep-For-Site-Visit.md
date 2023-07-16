@@ -37,7 +37,7 @@
 1. Go to [Link-Live](https://www.link-live.com) -> AirMapper -> Floorplan\
 ![Link Live AirMapper Menu](https://i.imgur.com/5U5edue.png)
 2. Select the needed floor plan(s) for the site
-3. Select the scanners being used with the checkboxes
+3. Select the scanners being used with the checkboxes below the floorplan
 4. Select "Push to Units"\
 ![Push To Units](https://i.imgur.com/umZR3En.png)
 
