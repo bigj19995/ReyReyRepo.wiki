@@ -15,10 +15,10 @@ The AirMapper page lets us look at and combine the data from site surveys in the
 By selecting the Wi-Fi Survey option we will pull up the corresponding heat map. Using the check boxes we can look at specific SSIDs and BSSIDs in question as well as determine the approximate location of existing APs on the site. (APs with more than one SSID may appear more than once) This tool will assist in determining best placement of new APs and diagnose issues with existing wireless\
 ## AirMapper Floorplans
 The Floorplans page will contain all uploaded floor plan files and allows us to calibrate and push floorplans to onsite scanners.\
-![](https://i.imgur.com/ocgCJ6x.png) \
+![](https://i.imgur.com/ocgCJ6x.png)
 ## Units
 The Units page is used to claim/view all units owned by the organization and to provide remote assistance to on site users.\
-![](https://i.imgur.com/1CglI5x.png) \
+![](https://i.imgur.com/1CglI5x.png)
 ## More > Share Album
 in the Results, Files, Analysis, & AirMapper pages an Add to Album button is present.\
  ![Image](https://i.imgur.com/gKY454T.png)\
