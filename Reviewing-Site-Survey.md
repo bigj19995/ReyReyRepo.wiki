@@ -16,4 +16,5 @@
 **Reynolds looks for signal no lower than -60 dbm**
 10. Report to send to the customer IT can be made on the bottom right.\
 ![Imgur](https://i.imgur.com/8InVEAS.png)
-Sending files to customers 
+
+## Sending files to customers 
