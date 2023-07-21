@@ -1,6 +1,6 @@
 ## Reviewing Site Survey for post deployment/troubleshooting.
 0. Finish Site Survey
-1. Got to ![Link Live AirMapper](https://www.link-live.com/airmapper/647f4681156927004bd38e90)
+1. Got to [Link Live AirMapper](https://www.link-live.com/airmapper/647f4681156927004bd38e90)
 2. Select Wi-Fi Site Survey.\
 ![Imgur](https://i.imgur.com/aZVVsUs.png)
 3. At the bottom left set the dBm -60
