@@ -42,7 +42,8 @@
 ![image](https://i.imgur.com/D6UfwVL.png)
 6. Slide the bar under the top graph to the far right\
 ![image](https://i.imgur.com/gdyN2uu.png)
-7. Walk problematic area or locations where wireless issues have been reported 
+7. Walk problematic area or locations where wireless issues have been reported \
+**Note the min dBm should be above -60 to consider the network fit for the wireless applications** 
 8. When walk is completed, go to the bottom of the chart page and select the 3 dots\
 ![image](https://i.imgur.com/E4TgIAQ.png)
 9. Select "Upload graphs to Link-Live" \
