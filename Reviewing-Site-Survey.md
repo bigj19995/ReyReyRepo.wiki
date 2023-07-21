@@ -19,3 +19,10 @@
 
 [Back to Site Survey ](https://github.com/bigj19995/ReyReyRepo/wiki/Performing-Site-Survey)
 ## Sending files to customers 
+in the Results, Files, Analysis, & AirMapper pages an Add to Album button is present.\
+ ![Image](https://i.imgur.com/gKY454T.png)\
+This option lets us put collections of data together to share with customers or other Reynolds employees.\
+After an album is put together we can go to Share Albums and create a temporary read only link that provides viewing access to the data.\
+![Image](https://i.imgur.com/yzCpxee.png) ![Image](https://i.imgur.com/WDVuiC1.png)
+ \
+After creation the link can be shared by the best means of the receiver and data can be viewed with or without Reynolds assistance.
