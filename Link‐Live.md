@@ -15,7 +15,7 @@ The Units page is used to claim/view all units owned by the organization and to 
 ## More > Share Album
 in the Results, Files, Analysis, & AirMapper pages an Add to Album button is present.\
  ![Image](https://i.imgur.com/gKY454T.png)\
-This option lets us put collections of data together to share with customers or other Reynolds employees.\
+This option lets us put collections of data together to share with customers or other Reynolds employees. \
 After an album is put together we can go to Share Albums and create a temporary read only link that provides viewing access to the data.\
 ![Image](https://i.imgur.com/yzCpxee.png)\ 
 After creation the link can be shared by the best means of the receiver and data can be viewed with or without Reynolds assistance.
