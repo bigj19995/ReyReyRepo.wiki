@@ -43,7 +43,8 @@
 6. Slide the bar under the top graph to the far right\
 ![image](https://i.imgur.com/gdyN2uu.png)
 7. Walk problematic area or locations where wireless issues have been reported \
-**Note the min dBm should be above -60 to consider the network fit for the wireless applications** 
+**Note the min dBm should be above -60 to consider the network fit for the wireless applications** \
+**If the dBm is -61 or lower the customer IT should be notified that the Wi-Fi strength needs to be improved**
 8. When walk is completed, go to the bottom of the chart page and select the 3 dots\
 ![image](https://i.imgur.com/E4TgIAQ.png)
 9. Select "Upload graphs to Link-Live" \
@@ -53,7 +54,7 @@
 ![image](https://i.imgur.com/DAIJeag.png)
 2. Select Start at the top right
 3. Let the test run until completion\
-**The % completed is shown in the upper right of the test
+**The % completed is shown in the upper right of the test**
 4. At the bottom of the test sellect the 3 dots
 5. Select Upload graphs to Link-Live\
 ![image](https://i.imgur.com/o39Oyyj.png)
