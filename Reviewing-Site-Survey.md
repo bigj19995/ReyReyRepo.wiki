@@ -1,17 +1,17 @@
 ## Reviewing Site Survey for post deployment/troubleshooting.
 0. Finish Site Survey
-1. Got to [Link Live AirMapper ](https://www.link-live.com/airmapper/647f4681156927004bd38e90)
+1. Got to ![Link Live AirMapper](https://www.link-live.com/airmapper/647f4681156927004bd38e90)
 2. Select Wi-Fi Site Survey.\
-[Imgur](https://i.imgur.com/aZVVsUs.png)
+![Imgur](https://i.imgur.com/aZVVsUs.png)
 3. At the bottom left set the dBm -60
 4. At the top left select Filters
 5. Select the SSID drop down and uncheck all SSIDs that are not used by the dealership
 6. Any areas of the dealership map that don't show as green or blue lack the needed signal strength required\
 **Dealership IP should be advised of areas needing improvement either with AP movement or power changes**
 7. Back out of the heat map and select Analysis\
-[Imgur](https://i.imgur.com/aZVVsUs.png)
+![Imgur](https://i.imgur.com/aZVVsUs.png)
 8. On the left select SSIDs\
-[Imgur](https://i.imgur.com/ObkM88B.png)
+![Imgur](https://i.imgur.com/ObkM88B.png)
 9. Find the SSID being worked on and compare its Type, Securities, and Signal\
 **Reynolds looks for signal no lower than -60 dbm**\
-10. Report to send to the customer IT can be made on the bottom right\ [Imgur](https://i.imgur.com/8InVEAS.png)
+10. Report to send to the customer IT can be made on the bottom right\ ![Imgur](https://i.imgur.com/8InVEAS.png)
