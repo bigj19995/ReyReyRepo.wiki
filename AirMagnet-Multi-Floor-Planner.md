@@ -1,4 +1,9 @@
 1. Obtain site map as an image file 
+2. Have a CSE or AM label the following 
+> * Areas where APs can not be placed
+> * Wall material for every wall
+> * Areas where Wi-Fi is needed for each SSID
+> * Areas that would dampen signal strength (rows of cars, cubicles, shop lifts)
 2. Open AirMagnet Survey Professional Edition
 3. Select Multi Floor Planner (this will open a new application)
 4. Select File > New or Ctrl + N
