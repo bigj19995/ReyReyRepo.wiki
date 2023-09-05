@@ -7,7 +7,7 @@
 4. At the top left select Filters
 5. Select the SSID drop down and uncheck all SSIDs that are not used by the dealership
 6. Any areas of the dealership map that don't show as green or blue lack the needed signal strength required\
-**Dealership IP should be advised of areas needing improvement either with AP movement or power changes**
+**Dealership IT should be advised of areas needing improvement either with AP movement or power changes**
 7. Back out of the heat map and select Analysis\
 ![Imgur](https://i.imgur.com/aZVVsUs.png)
 8. On the left select SSIDs\
