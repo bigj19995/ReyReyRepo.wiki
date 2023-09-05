@@ -15,7 +15,7 @@
 9. Find the SSID being worked on and compare its Type, Securities, and Signal\
 **Reynolds looks for signal no lower than -60 dbm**
 10. Views of the current filters can be made with the bottom right options\
-**Views make up the page of generated reports
+**Views make up the page of generated reports**\
 ![Imgur](https://i.imgur.com/8InVEAS.png)
 10. Report for Reynolds documentation\customer IT can be made on the bottom right.\
 
