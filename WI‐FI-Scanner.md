@@ -11,7 +11,7 @@
 2. [Running the Scan](https://github.com/bigj19995/ReyReyRepo/wiki/Performing-Site-Survey#running-the-scan-1)
 3. [Uploading Scans](https://github.com/bigj19995/ReyReyRepo/wiki/Performing-Site-Survey#uploading-the-scan-1)
 ## [WI‐FI Troubleshooting](https://github.com/bigj19995/ReyReyRepo/wiki/WI%E2%80%90FI-Troubleshooting)
-1. [Set Up AutoTest App](https://github.com/bigj19995/ReyReyRepo/wiki/WI%E2%80%90FI-Troubleshooting/_edit#set-up-auto-test)
-2. [Running  AutoTest](https://github.com/bigj19995/ReyReyRepo/wiki/WI%E2%80%90FI-Troubleshooting/_edit#run-test)
+1. [Set Up AutoTest App](https://github.com/bigj19995/ReyReyRepo/wiki/WI%E2%80%90FI-Troubleshooting/#set-up-auto-test)
+2. [Running  AutoTest](https://github.com/bigj19995/ReyReyRepo/wiki/WI%E2%80%90FI-Troubleshooting/#run-test)
 
 [BACK TO NET-ALLY](https://github.com/bigj19995/ReyReyRepo/wiki/Net%E2%80%90Ally)
