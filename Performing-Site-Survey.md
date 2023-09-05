@@ -1,4 +1,4 @@
-## Active Scan/
+## Active Scan
 **Active Scans should be used for post AP deployment or site troubleshooting of SSIDs we can connect to**\
 **Active Scans are preferred as we can collect more information on the networks in question.**
 ### Setting Up AirMapper
@@ -41,7 +41,7 @@
 
 [BACK TO WI-FI SCANNER](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner)
 
-## Passive Scan\
+## Passive Scan
 **Passive Scans should be used in pre-deployment or on sites we can not connect to the SSIDs.**
 ### Setting Up AirMapper
 0. Make sure [Site Prep](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner#prep-for-site-visit) work is done
