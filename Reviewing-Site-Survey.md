@@ -17,7 +17,7 @@
 10. Views of the current filters can be made with the bottom right options\
 **Views make up the page of generated reports**\
 ![Imgur](https://i.imgur.com/8InVEAS.png)
-10. Report for Reynolds documentation\customer IT can be made on the bottom right.\
+10. Report for Reynolds documentation\customer IT can be made on the bottom right.
 
 [Back to Site Survey ](https://github.com/bigj19995/ReyReyRepo/wiki/Performing-Site-Survey)
 ## Sending files to customers 
