@@ -1,6 +1,5 @@
 ## Active Scan
 **Active Scans should be used for post AP deployment or site troubleshooting of SSIDs we can connect to**\
-**Active Scans are preferred as we can collect more information on the networks in question.**
 ### Setting Up AirMapper
 0. Make sure [Site Prep](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner#prep-for-site-visit) work is done
 1. From the home screen of the tool select the AirMapper App\
@@ -16,7 +15,6 @@
 8. Select OK
 9. Select Name 
 1. Name the scan with the location you are scanning 
-2. Dwell Time should be set to 250ms
 ### Running the Scan
 1. Go to the AirMapper home screen 
 2. Select START at the top right\
@@ -42,7 +40,7 @@
 [BACK TO WI-FI SCANNER](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner)
 
 ## Passive Scan
-**Passive Scans should be used in pre-deployment or on sites we can not connect to the SSIDs.**
+**Passive Scans should be used in pre-deployment, sites we can not connect to the SSIDs, or sites where we want total environment data.**
 ### Setting Up AirMapper
 0. Make sure [Site Prep](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner#prep-for-site-visit) work is done
 1. From the home screen of the tool select the AirMapper App\
