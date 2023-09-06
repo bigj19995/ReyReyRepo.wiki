@@ -41,7 +41,7 @@
 [BACK TO WI-FI SCANNER](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner)
 
 ## Passive Scan
-**Passive Scans should be used in pre-deployment, sites we can not connect to the SSIDs, or sites where we want total environment data.**
+**Passive Scans should be used in pre-deployment or sites where we want total environment data.**
 ### Setting Up AirMapper
 0. Make sure [Site Prep](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner#prep-for-site-visit) work is done
 1. From the home screen of the tool select the AirMapper App\
