@@ -19,7 +19,7 @@
 ### Analysis export:
 View 1:
 * SSID Tab
-* Filters: On site SSIDs \ 
+* Filters: On site SSIDs 
 
 View 2:
 * BSSIDs Tab
@@ -42,19 +42,19 @@ View 2:
 
 ### Wi-Fi survey export(per SSID of note):
 View 1:
-* Signal (dbm)\
+* Signal (dbm)
 
 View 2:
-* Adjacent Channel Interference\
+* Adjacent Channel Interference
 
 View 3:
-* Co-Channel Interference\
+* Co-Channel Interference
 
 View 4:
-* AP coverage\
+* AP coverage
 
 View 5 (for ST):
 * Signal (dBm)
-* filter to -60\
+* filter to -60
 
 AVG .01 if we keep 2 for 1/3 of Reynolds CIF entrees 430GB
