@@ -2,7 +2,7 @@
 * Floor plan with calibration measurement
 * Document wall window and door type  
 * Document structures that would weaken Wi-Fi (cubes cars lifts)
-* Link-Live Survey Perp
+##  Link-Live Survey Perp
 * Collect Floor plan with calibration measurement 
 * Collect Wi-Fi SSIDs and Keys
 
