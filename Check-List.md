@@ -61,3 +61,10 @@ View 5 (for Service Touch customers):
 * Signal (dBm)
 * filter to -60
 
+
+
+
+
+
+
+
