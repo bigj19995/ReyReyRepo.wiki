@@ -1,11 +1,12 @@
 ## AirMagnet (site survey)
-* CSE or AM collected Floor plan showing all walls windows and doors with calibration measurement
-* CSE or AM collected Document wall window and door type
-* CSE or AM collected Document structures that would weaken Wi-Fi (cubes, cars, lifts)
+* CSE or Customer collected Floor plan showing all walls windows and doors with calibration measurement
+* CSE or Customer collected Document wall window and door type
+* CSE or Customer collected Document structures that would weaken Wi-Fi (cubes, cars, lifts)
+* NDT user confirmed delivery of floor plan and needed data
 
 ## Link-Live Survey Perp (Site Validation)
-* CSE or AM collected Floor plan with all walls and calibration measurement 
-* CSE or AM collected Wi-Fi SSIDs and Passwords in use on site
+* CSE or Customer collected Floor plan with all walls and calibration measurement 
+* CSE or Customer collected Wi-Fi SSIDs and Passwords in use on site
 * TAC users confirmed delivery of floor plan and SSID info 
 
 ## Running Survey (Site Validation)
