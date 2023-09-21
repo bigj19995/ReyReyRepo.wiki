@@ -19,7 +19,7 @@
 ### Analysis export:
 View 1:
 * SSID Tab
-* Filters: On site SSIDs
+* Filters: On site SSIDs \ 
 
 View 2:
 * BSSIDs Tab
@@ -43,12 +43,16 @@ View 2:
 ### Wi-Fi survey export(per SSID of note):
 View 1:
 * Signal (dbm)\
+
 View 2:
 * Adjacent Channel Interference\
+
 View 3:
 * Co-Channel Interference\
+
 View 4:
 * AP coverage\
+
 View 5 (for ST):
 * Signal (dBm)
 * filter to -60\
