@@ -53,7 +53,7 @@ View 3:
 View 4:
 * AP coverage
 
-View 5 (for ST):
+View 5 (for Service Touch):
 * Signal (dBm)
 * filter to -60
 
