@@ -16,6 +16,8 @@
 8. Select OK
 9. Select Name 
 1. Name the scan with the location you are scanning 
+2. Set up the Auto-Test app with the SSID and Password you are looking to scan
+3. Start the Auto-Test scan
 ### Running the Scan
 1. Go to the AirMapper home screen 
 2. Select START at the top right\
