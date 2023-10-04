@@ -16,7 +16,7 @@
 8. Select OK
 9. Select Name 
 1. Name the scan with the location you are scanning 
-2. Set up the Auto-Test app with the SSID and Password you are looking to scan
+2. [Set up the Auto-Test app](https://github.com/bigj19995/ReyReyRepo/wiki/WI%E2%80%90FI-Troubleshooting#set-up-auto-test) with the SSID and Password you are looking to scan
 3. Start the Auto-Test scan
 ### Running the Scan
 1. Go to the AirMapper home screen 
