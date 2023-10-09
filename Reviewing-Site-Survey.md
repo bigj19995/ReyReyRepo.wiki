@@ -1,6 +1,6 @@
 ## Reviewing Site Survey for post deployment/troubleshooting.
 0. Finish Site Survey
-1. Got to [Link Live AirMapper](https://www.link-live.com/airmapper/647f4681156927004bd38e90)
+1. Go to [Link Live AirMapper](https://www.link-live.com/airmapper/647f4681156927004bd38e90)
 2. Select Wi-Fi Site Survey.\
 ![Imgur](https://i.imgur.com/aZVVsUs.png)
 3. At the bottom left set the dBm -60
@@ -13,11 +13,12 @@
 8. On the left select SSIDs\
 ![Imgur](https://i.imgur.com/ObkM88B.png)
 9. Find the SSID being worked on and compare its Type, Securities, and Signal\
-**Reynolds looks for signal no lower than -60 dbm**
-10. Views of the current filters can be made with the bottom right options\
+**Reynolds looks for signal no lower than -60 dbm for service touch and -76 for normal use**
+## Making PDF reports.
+1. Views of the current filters can be made with the bottom right options\
 **Views make up the page of generated reports**\
 ![Imgur](https://i.imgur.com/8InVEAS.png)
-10. Report for Reynolds documentation\customer IT can be made on the bottom right.
+2. Report for Reynolds documentation\customer IT can be made on the bottom right.
 
 [Back to Site Survey ](https://github.com/bigj19995/ReyReyRepo/wiki/Performing-Site-Survey)
 ## Sending files to customers 
