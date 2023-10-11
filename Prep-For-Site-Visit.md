@@ -15,7 +15,8 @@
 2. Fill the Distance box with the number collected in step 2
 ![Calibration](https://i.imgur.com/G28DiE6.png)
 3. Select Set Calibration 
-4. Select Publish and confirm the file was added to Floorplans
+4. Set Signal Propagation to 10
+5. Select Publish and confirm the file was added to Floorplans
 
 
 ***
