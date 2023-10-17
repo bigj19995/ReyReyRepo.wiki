@@ -33,7 +33,7 @@ After creation the link can be shared by the best means of the receiver and data
 3. Create the following views in Analysis:\
 **View 1:**
 * SSID Tab
-* Filters: On site SSIDs 
+* Filters: On site SSIDs\
 **View 2:**
 * BSSIDs Tab
 * Filters: On site SSIDs
@@ -60,7 +60,7 @@ After creation the link can be shared by the best means of the receiver and data
 **View 3:**
 * Co-Channel Interference\
 **View 4:**
-* AP coverage\
+* AP coverage\\
 **View 5 (for Service Touch customers):**
 * Signal (dBm)
 * filter to -60
