@@ -66,5 +66,6 @@ After creation the link can be shared by the best means of the receiver and data
 * filter to -60
 
 5. Generate a report for Reynolds documentation\customer IT by expanding the purple button at the bottom right and selecting Generate Report.
+6. Uncheck current view and order the views by type.
 6. Go to the File tab and export/download the report made after generation is completed.
 7. After download safe to the Network Design folder (keeping no more than the 2 most recent files) and send the PDF to the needed parties.
