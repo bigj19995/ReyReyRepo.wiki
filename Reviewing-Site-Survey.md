@@ -54,13 +54,13 @@ View 2:
 * Clients
 4. Create the following views in Wi-Fi Survey:\
 View 1:
-* Signal(dbm)
+* Signal(dbm)\
 View 2:
-* Adjacent Channel Interference
+* Adjacent Channel Interference\
 View 3:
-* Co-Channel Interference
+* Co-Channel Interference\
 View 4:
-* AP coverage
+* AP coverage\
 View 5 (for Service Touch customers):
 * Signal (dBm)
 * filter to -60
