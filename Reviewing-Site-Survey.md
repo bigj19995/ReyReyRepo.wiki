@@ -26,7 +26,7 @@ After an album is put together we can go to Share Albums and create a temporary 
 After creation the link can be shared by the best means of the receiver and data can be viewed with or without Reynolds assistance.
 
 ## Making PDF reports.
-1. Views of the current filters can be made with the bottom right options\
+1. In both AirMapper and Analysis views of the current filters can be made by expanding the purple button at the bottom right and selecting "Create View"\
 **Views make up the page of generated reports**\
 ![Imgur](https://i.imgur.com/8InVEAS.png)
 2. Report for Reynolds documentation\customer IT can be made on the bottom right.
