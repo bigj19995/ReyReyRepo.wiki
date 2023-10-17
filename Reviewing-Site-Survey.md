@@ -31,10 +31,10 @@ After creation the link can be shared by the best means of the receiver and data
 ![Imgur](https://i.imgur.com/8InVEAS.png)
 2. When creating reports for more than one SSID remove the text form the Description box from all but the last SSID view.
 3. Create the following views in Analysis:\
-View 1:
+**View 1:**
 * SSID Tab
 * Filters: On site SSIDs 
-View 2:
+**View 2:**
 * BSSIDs Tab
 * Filters: On site SSIDs
 * Columns Set To: 
@@ -53,15 +53,15 @@ View 2:
 * Max Rates
 * Clients
 4. Create the following views in Wi-Fi Survey:\
-View 1:
+**View 1:**
 * Signal(dbm)\
-View 2:
+**View 2:**
 * Adjacent Channel Interference\
-View 3:
+**View 3:**
 * Co-Channel Interference\
-View 4:
+**View 4:**
 * AP coverage\
-View 5 (for Service Touch customers):
+**View 5 (for Service Touch customers):**
 * Signal (dBm)
 * filter to -60
 
