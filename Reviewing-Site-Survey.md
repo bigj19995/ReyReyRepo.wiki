@@ -14,11 +14,6 @@
 ![Imgur](https://i.imgur.com/ObkM88B.png)
 9. Find the SSID being worked on and compare its Type, Securities, and Signal\
 **Reynolds looks for signal no lower than -60 dbm for service touch and -76 for normal use**
-## Making PDF reports.
-1. Views of the current filters can be made with the bottom right options\
-**Views make up the page of generated reports**\
-![Imgur](https://i.imgur.com/8InVEAS.png)
-2. Report for Reynolds documentation\customer IT can be made on the bottom right.
 
 [Back to Site Survey ](https://github.com/bigj19995/ReyReyRepo/wiki/Performing-Site-Survey)
 ## Sending files to customers 
@@ -29,3 +24,9 @@ After an album is put together we can go to Share Albums and create a temporary 
 ![Image](https://i.imgur.com/yzCpxee.png) ![Image](https://i.imgur.com/WDVuiC1.png)
  \
 After creation the link can be shared by the best means of the receiver and data can be viewed with or without Reynolds assistance.
+
+## Making PDF reports.
+1. Views of the current filters can be made with the bottom right options\
+**Views make up the page of generated reports**\
+![Imgur](https://i.imgur.com/8InVEAS.png)
+2. Report for Reynolds documentation\customer IT can be made on the bottom right.
