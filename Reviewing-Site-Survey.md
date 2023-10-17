@@ -30,7 +30,7 @@ After creation the link can be shared by the best means of the receiver and data
 **Views make up the page of generated reports**\
 ![Imgur](https://i.imgur.com/8InVEAS.png)
 2. When creating reports for more than one SSID remove the text form the Description box from all but the last SSID view.
-3. Create the following views in Analysis:
+3. Create the following views in Analysis:\
 View 1:
 * SSID Tab
 * Filters: On site SSIDs 
@@ -52,7 +52,7 @@ View 2:
 * Retries
 * Max Rates
 * Clients
-3. Create the following views in Wi-Fi Survey:
+4. Create the following views in Wi-Fi Survey:\
 View 1:
 * Signal(dbm)
 View 2:
@@ -64,4 +64,6 @@ View 4:
 View 5 (for Service Touch customers):
 * Signal (dBm)
 * filter to -60
-2. Report for Reynolds documentation\customer IT can be made on the bottom right.
+
+5. Generate a report for Reynolds documentation\customer IT by expanding the purple button at the bottom right and selecting Generate Report.
+6. Go to the File tab and export/download the report made after generation is completed.
