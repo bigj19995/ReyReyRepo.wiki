@@ -60,7 +60,7 @@ After creation the link can be shared by the best means of the receiver and data
 **View 3:**
 * Co-Channel Interference\
 **View 4:**
-* AP coverage\\
+* AP coverage\
 **View 5 (for Service Touch customers):**
 * Signal (dBm)
 * filter to -60
