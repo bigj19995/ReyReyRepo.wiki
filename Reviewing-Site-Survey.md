@@ -32,17 +32,30 @@ After creation the link can be shared by the best means of the receiver and data
 2. When creating reports for more than one SSID remove the text form the Description box for all but the last SSID of the View.
 3. Create the following views in Wi-Fi Survey:\
 **View 1:**
-* Signal(dbm) <br/> <br/>
+* Signal(dbm) 
+* Name: {SSID} Signal Map
+<br/> <br/>
+
 **View 2:**
-* Adjacent Channel Interference <br/> <br/>
+* Adjacent Channel Interference 
+* Name: {SSID} Adjacent Channel Map
+<br/> <br/>
+
 **View 3:**
-* Co-Channel Interference <br/> <br/>
+* Co-Channel Interference 
+* Name: {SSID} Co-Channel Map
+<br/> <br/>
+
 **View 4:**
 * AP coverage
-* Band 5 gHz <br/> <br/>
+* Band 5 gHz 
+* Name: {SSID} AP Coverage Map
+<br/> <br/>
+
 **View 5 (for Service Touch customers):**
 * Signal (dBm)
 * filter to -60
+* Name: Service Touch Coverage Map
 
 4. Generate a report for Reynolds documentation\customer IT by expanding the purple button at the bottom right and selecting Generate Report.
 5. Uncheck current view and order the views by type.
