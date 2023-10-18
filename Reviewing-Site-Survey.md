@@ -29,43 +29,21 @@ After creation the link can be shared by the best means of the receiver and data
 1. In both AirMapper and Analysis views of the current filters can be made by expanding the purple button at the bottom right and selecting "Create View"\
 **Views make up the page of generated reports**\
 ![Imgur](https://i.imgur.com/8InVEAS.png)
-2. When creating reports for more than one SSID remove the text form the Description box from all but the last SSID view.
-3. Create the following views in Analysis:\
+2. When creating reports for more than one SSID remove the text form the Description box for all but the last SSID of the View.
+3. Create the following views in Wi-Fi Survey:\
 **View 1:**
-* SSID Tab
-* Filters: On site SSIDs\
+* Signal(dbm)\ <br/>
 **View 2:**
-* BSSIDs Tab
-* Filters: On site SSIDs
-* Columns Set To: 
-* SSID
-* BSSID
-* NAME
-* AP
-* Channel
-* Channel Width
-* Type
-* Signal
-* SNR
-* Securities
-* Basic Rates
-* Retries
-* Max Rates
-* Clients
-4. Create the following views in Wi-Fi Survey:\
-**View 1:**
-* Signal(dbm)\
-**View 2:**
-* Adjacent Channel Interference\
+* Adjacent Channel Interference\ <br/>
 **View 3:**
-* Co-Channel Interference\
+* Co-Channel Interference\ <br/>
 **View 4:**
-* AP coverage\
+* AP coverage\ <br/>
 **View 5 (for Service Touch customers):**
 * Signal (dBm)
 * filter to -60
 
-5. Generate a report for Reynolds documentation\customer IT by expanding the purple button at the bottom right and selecting Generate Report.
-6. Uncheck current view and order the views by type.
+4. Generate a report for Reynolds documentation\customer IT by expanding the purple button at the bottom right and selecting Generate Report.
+5. Uncheck current view and order the views by type.
 6. Go to the File tab and export/download the report made after generation is completed.
 7. After download safe to the Network Design folder (keeping no more than the 2 most recent files) and send the PDF to the needed parties.
