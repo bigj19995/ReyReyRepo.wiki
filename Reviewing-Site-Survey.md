@@ -32,13 +32,14 @@ After creation the link can be shared by the best means of the receiver and data
 2. When creating reports for more than one SSID remove the text form the Description box for all but the last SSID of the View.
 3. Create the following views in Wi-Fi Survey:\
 **View 1:**
-* Signal(dbm)<br/> <br/>
+* Signal(dbm) <br/> <br/>
 **View 2:**
-* Adjacent Channel Interference<br/> <br/>
+* Adjacent Channel Interference <br/> <br/>
 **View 3:**
-* Co-Channel Interference<br/> <br/>
+* Co-Channel Interference <br/> <br/>
 **View 4:**
-* AP coverage<br/> <br/>
+* AP coverage
+* Band 5 gHz <br/> <br/>
 **View 5 (for Service Touch customers):**
 * Signal (dBm)
 * filter to -60
