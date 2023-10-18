@@ -29,8 +29,10 @@ After creation the link can be shared by the best means of the receiver and data
 1. In both AirMapper and Analysis views of the current filters can be made by expanding the purple button at the bottom right and selecting "Create View"\
 **Views make up the page of generated reports**\
 ![Imgur](https://i.imgur.com/8InVEAS.png)
-2. When creating reports for more than one SSID remove the text form the Description box for all but the last SSID of the View.
-3. Create the following views in Wi-Fi Survey:\
+2. When creating reports for more than one SSID remove the text from the Description box for all but the last SSID of the View.
+3. Create the following views in Wi-Fi Survey:
+<br/> <br/>
+
 **View 1:**
 * Map Type: Signal(dbm) .
 * SSID: one view per SSID on our APs
