@@ -56,6 +56,8 @@ After creation the link can be shared by the best means of the receiver and data
 * Signal (dBm)
 * filter to -60
 * Name: Service Touch Coverage Map
+* Description: Signal heatmap show RF strength and coverage of the survey area. Wireless clients must receive adequate signal levels from its Access Point to insure Service Touch will function without issue. The acceptable signal set for
+Reynolds service touch is -60 dBm to 0 dBm. Areas marked with color in the survey have passed this evaluation
 
 4. Generate a report for Reynolds documentation\customer IT by expanding the purple button at the bottom right and selecting Generate Report.
 5. Uncheck current view and order the views by type.
