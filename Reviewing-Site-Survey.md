@@ -33,28 +33,28 @@ After creation the link can be shared by the best means of the receiver and data
 3. Create the following views in Wi-Fi Survey:
 <br/> 
 
-**View 1:**
+**View Set 1:**
 * Map Type: Signal(dbm) .
 * SSID: one view per SSID on our APs
 * Name: {SSID} Signal Map
 * Description: Default
 <br/> <br/>
 
-**View 2:**
+**View Set 2:**
 * Map Type: Adjacent Channel Interference 
 * SSID: one view per SSID on our APs
 * Name: {SSID} Adjacent Channel Map
 * Description: Default
 <br/> <br/>
 
-**View 3:**
+**View Set 3:**
 * Map Type: Co-Channel Interference
 * SSID: one view per SSID on our APs 
 * Name: {SSID} Co-Channel Map
 * Description: Default
 <br/> <br/>
 
-**View 4:**
+**View Set 4:**
 * Map Type: AP coverage
 * SSID: one view per SSID on our APs
 * Band 5 gHz 
@@ -62,7 +62,7 @@ After creation the link can be shared by the best means of the receiver and data
 * Description: Default
 <br/> <br/>
 
-**View 5 (for Service Touch customers):**
+**View Set 5 (for Service Touch customers):**
 * Map Type: Signal (dBm)
 * SSID: SSID used by service touch tablets
 * Filter to -60
