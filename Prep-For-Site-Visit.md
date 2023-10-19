@@ -35,6 +35,7 @@
 8. Back out to the Link-Live home screen
 9. Find the Name for the scanner in Bold at the top\
 ![Name](https://i.imgur.com/GElMGUD.png)
+0. If the unit does not have a floor map contact TACN to perform the following actions 
 1. Go to [Link-Live](https://www.link-live.com) -> AirMapper -> Floorplan\
 ![Link Live AirMapper Menu](https://i.imgur.com/5U5edue.png)
 2. Select the needed floor plan(s) for the site
