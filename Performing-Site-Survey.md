@@ -36,9 +36,9 @@
 1. Select the upload button in the top right\
 ![image](https://i.imgur.com/KMCPq0r.png)
 2. Select Upload to Link-Live 
-3. Login to [Link-Live](https://www.link-live.com) -> AirMapper - AirMapper 
-4. Confirm that the file was uploaded
-5. [Review Site Survey](https://github.com/bigj19995/ReyReyRepo/wiki/Reviewing-Site-Survey)
+3. Call into the TACN to confirm file was uploaded and no areas were missed.
+4. Collect info from on-site users of problematic areas.
+5. [With TACN review the data collected.](https://github.com/bigj19995/ReyReyRepo/wiki/Reviewing-Site-Survey)
 
 [BACK TO WI-FI SCANNER](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner)
 
@@ -77,8 +77,8 @@
 1. Select the upload button in the top right\
 ![image](https://i.imgur.com/KMCPq0r.png)
 2. Select Upload to Link-Live 
-3. Login to [Link-Live](https://www.link-live.com) -> AirMapper - AirMapper 
-4. Confirm that the file was uploaded
-5. [Review Site Survey](https://github.com/bigj19995/ReyReyRepo/wiki/Reviewing-Site-Survey)
+3. Call into the TACN to confirm file was uploaded and no areas were missed.
+4. Collect info from on-site users of problematic areas.
+5. [With TACN review the data collected.](https://github.com/bigj19995/ReyReyRepo/wiki/Reviewing-Site-Survey)
 
 [BACK TO WI-FI SCANNER](https://github.com/bigj19995/ReyReyRepo/wiki/WI‐FI-Scanner)
