@@ -55,9 +55,9 @@ After creation the link can be shared by the best means of the receiver and data
 <br/> <br/>
 
 **View Set 4:**
-* Map Type: AP coverage
+* Map Type: AP Radio coverage
 * SSID: one view per SSID on our APs
-* Band 5 gHz 
+* Threshold: -72 dBm
 * Name: {SSID} AP Coverage Map
 * Description: Default
 <br/> <br/>
