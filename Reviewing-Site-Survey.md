@@ -84,4 +84,4 @@ Reynolds service touch is -60 dBm to 0 dBm. Areas marked with color in the surve
 4. Generate a report for Reynolds documentation\customer IT by expanding the purple button at the bottom right and selecting Generate Report.
 5. Uncheck current view and order the views by type.
 6. Go to the File tab and export/download the report made after generation is completed.
-7. After download safe to the Network Design folder (keeping no more than the 2 most recent files) and send the PDF to the needed parties.
+7. After download save to the Network Design folder (keeping no more than the 2 most recent files) and send the PDF to the needed parties.
