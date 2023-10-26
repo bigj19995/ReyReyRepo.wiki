@@ -27,7 +27,7 @@
 6. Select the SSID used for service touch and uncheck all other SSIDs.
 7. Any areas of the dealership map that don't show as green or blue lack the needed signal strength required\
 **Dealership IT should be advised of areas needing improvement either with AP movement or power changes**
-**Reynolds looks for signal no lower than -60 dbm for service touch and -76 for normal use**
+**Reynolds looks for signal no lower than -60 dbm for service touch**
 
 ## Reviewing Site Survey for TSP.
 0. Finish Site Survey ensuring the needed coverage 
