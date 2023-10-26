@@ -65,8 +65,19 @@ After creation the link can be shared by the best means of the receiver and data
 **View Set 5 (for Service Touch customers):**
 * Map Type: Signal (dBm)
 * SSID: SSID used by service touch tablets
+* Band: 2.4 GHz
 * Filter to -60
-* Name: Service Touch Coverage Map
+* Name: Service Touch 2.4 GHz Coverage Map
+* Description: Signal heatmap show RF strength and coverage of the survey area. Wireless clients must receive adequate signal levels from its Access Point to insure Service Touch will function without issue. The acceptable signal set for
+Reynolds service touch is -60 dBm to 0 dBm. Areas marked with color in the survey have passed this evaluation.
+<br/> <br/>
+
+**View Set 6 (for Service Touch customers):**
+* Map Type: Signal (dBm)
+* SSID: SSID used by service touch tablets
+* Band : 5 GHz
+* Filter to -60
+* Name: Service Touch 5 GHz Coverage Map
 * Description: Signal heatmap show RF strength and coverage of the survey area. Wireless clients must receive adequate signal levels from its Access Point to insure Service Touch will function without issue. The acceptable signal set for
 Reynolds service touch is -60 dBm to 0 dBm. Areas marked with color in the survey have passed this evaluation.
 
