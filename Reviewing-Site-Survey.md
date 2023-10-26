@@ -3,17 +3,51 @@
 1. Go to [Link Live AirMapper](https://www.link-live.com/airmapper/647f4681156927004bd38e90)
 2. Select Wi-Fi Site Survey.\
 ![Imgur](https://i.imgur.com/aZVVsUs.png)
-3. At the bottom left set the dBm -60
-4. At the top left select Filters
-5. Select the SSID drop down and uncheck all SSIDs that are not used by the dealership
-6. Any areas of the dealership map that don't show as green or blue lack the needed signal strength required\
+3. Set Signal Propagation to 15ft
+4. At the bottom left set the dBm -72 for normal use or -60 for service touch
+5. At the top left select Filters
+6. Select the SSID drop down and uncheck all SSIDs not under review.
+7. Any areas of the dealership map that don't show as green or blue lack the needed signal strength required\
 **Dealership IT should be advised of areas needing improvement either with AP movement or power changes**
-7. Back out of the heat map and select Analysis\
+8. Back out of the heat map and select Analysis\
 ![Imgur](https://i.imgur.com/aZVVsUs.png)
-8. On the left select SSIDs\
+9. On the left select SSIDs\
 ![Imgur](https://i.imgur.com/ObkM88B.png)
-9. Find the SSID being worked on and compare its Type, Securities, and Signal\
+0. Find the SSID being worked on and compare its Type, Securities, and Signal\
 **Reynolds looks for signal no lower than -60 dbm for service touch and -76 for normal use**
+
+## Reviewing Site Survey for Service Touch.
+0. Finish Site Survey
+1. Go to [Link Live AirMapper](https://www.link-live.com/airmapper/647f4681156927004bd38e90)
+2. Select Wi-Fi Site Survey.\
+![Imgur](https://i.imgur.com/aZVVsUs.png)
+3. Set Signal Propagation to 15ft
+4. At the bottom left set the dBm -60
+5. At the top left select Filters
+6. Select the SSID used for service touch and uncheck all other SSIDs.
+7. Any areas of the dealership map that don't show as green or blue lack the needed signal strength required\
+**Dealership IT should be advised of areas needing improvement either with AP movement or power changes**
+**Reynolds looks for signal no lower than -60 dbm for service touch and -76 for normal use**
+
+## Reviewing Site Survey for TSP.
+0. Finish Site Survey ensuring the needed coverage 
+1. Review the TSP requirements document (LINK TO DOC)
+2. Go to [Link Live AirMapper](https://www.link-live.com/airmapper/647f4681156927004bd38e90)
+3. Select Wi-Fi Site Survey.\
+![Imgur](https://i.imgur.com/aZVVsUs.png)
+4. Set Signal Propagation to 15ft
+5. At the bottom left set the dBm -60
+6. Perform the following steps 7-9 for each of the SSIDs in use at the site
+7. At the top left select Filters
+8. Select the SSID drop down and uncheck all but SSID being looked at
+9. Make note of areas of the dealership map that don't show as green or blue as they lack the needed signal strength required\
+**Dealership IT should be advised of areas needing improvement either with AP movement or power changes**
+0. Back out of the heat map and select Analysis\
+![Imgur](https://i.imgur.com/aZVVsUs.png)
+1. On the left select SSIDs\
+![Imgur](https://i.imgur.com/ObkM88B.png)
+2. Find the SSIDs in use on site and compare its Type, Securities, and Signal to the checklist\
+
 
 [Back to Site Survey ](https://github.com/bigj19995/ReyReyRepo/wiki/Performing-Site-Survey)
 ## Sending files to customers or CSEs
