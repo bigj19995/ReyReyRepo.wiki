@@ -1,4 +1,4 @@
-## Reviewing Site Survey for post deployment/troubleshooting.
+## Reviewing Site Survey for post deployment/troubleshooting
 0. Finish Site Survey
 1. Go to [Link Live AirMapper](https://www.link-live.com/airmapper/647f4681156927004bd38e90)
 2. Select Wi-Fi Site Survey.\
@@ -16,7 +16,7 @@
 0. Find the SSID being worked on and compare its Type, Securities, and Signal\
 **Reynolds looks for signal no lower than -60 dbm for service touch and -76 for normal use**
 
-## Reviewing Site Survey for Service Touch.
+## Reviewing Site Survey for Service Touch
 0. Finish Site Survey
 1. Go to [Link Live AirMapper](https://www.link-live.com/airmapper/647f4681156927004bd38e90)
 2. Select Wi-Fi Site Survey.\
@@ -29,7 +29,7 @@
 **Dealership IT should be advised of areas needing improvement either with AP movement or power changes**
 **Reynolds looks for signal no lower than -60 dbm for service touch**
 
-## Reviewing Site Survey for TSP.
+## Reviewing Site Survey for TSP
 0. Finish Site Survey ensuring the needed coverage 
 1. Review the TSP requirements document (LINK TO DOC)
 2. Go to [Link Live AirMapper](https://www.link-live.com/airmapper/647f4681156927004bd38e90)
